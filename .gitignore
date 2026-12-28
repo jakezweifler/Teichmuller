@@ -1,0 +1,21 @@
+# Lake and Lean build products
+/.lake/
+*.olean
+*.olean.*
+*.ilean
+*.ilean.*
+*.ir
+*.ir.*
+*.o
+*.a
+*.so
+*.dylib
+*.dll
+
+# Local instructions, progress notes and historical sketches
+/AGENTS.md
+/PROGRESS.md
+/Optional/*.lean.in
+
+# macOS metadata
+.DS_Store

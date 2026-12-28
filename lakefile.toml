@@ -1,0 +1,32 @@
+name = "teichmuller"
+version = "0.1.0"
+defaultTargets = ["Teichmuller"]
+
+[leanOptions]
+relaxedAutoImplicit = false
+maxSynthPendingDepth = 3
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "6c9a0a07bbbce9b0205b16c83a17b8458f4bcdf9"
+
+[[lean_lib]]
+name = "Teichmuller"
+
+[[lean_lib]]
+name = "TauCeti"
+srcDir = "Vendor"
+globs = ["TauCeti.*"]
+leanOptions = { relaxedAutoImplicit = true, maxSynthPendingDepth = 3 }
+
+[[lean_lib]]
+name = "ClassificationOfSurfaces"
+srcDir = "Vendor"
+globs = ["ClassificationOfSurfaces.*"]
+
+[[lean_lib]]
+name = "DifferentialGeometry"
+srcDir = "Vendor"
+globs = ["DifferentialGeometry.*"]
+leanOptions = { autoImplicit = false, pp.unicode.fun = true }
